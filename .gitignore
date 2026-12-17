@@ -1,0 +1,13 @@
+# Secrets
+.env
+.env.*
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Large dataset and vector database
+data/optimized_recipes_for_rag.csv
+recipe_db/
