@@ -8,7 +8,7 @@ Streamlit recipe chatbot using:
 - Food.com `RAW_recipes.csv`
 - `sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2` for multilingual embeddings
 - ChromaDB for vector search
-- Gemenai (`gemini-3.5-flash-lite` by default) for intent routing and answer generation or Ollama as you like
+- Gemini (`gemini-3.5-flash-lite` by default) for intent routing and answer generation or Ollama as you like
 - Streamlit for the chat UI
 
 ## 1. Project files
